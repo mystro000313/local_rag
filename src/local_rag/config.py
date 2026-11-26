@@ -1,0 +1,8 @@
+CHUNK_SIZE = 1200
+CHUNK_OVERLAP = 200
+TOP_K = 3
+OLLAMA_HOST = "http://localhost:11434"
+TEMPERATURE = 0.2
+EMBED_MODEL = "Qwen/Qwen3-Embedding-0.6B"
+EMBEDDING_DIM = 1024
+OLLAMA_MODEL = "granite4:micro"

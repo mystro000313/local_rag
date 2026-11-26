@@ -1,0 +1,18 @@
+rag-local/
+├── .venv/                  # Virtual environment (created by uv, don't commit)
+├── src/
+│   └── local_rag/          #  actual Python package
+│       ├── __init__.py     # Makes the directory a package
+│       ├── config.py       # Your constants (model name, chunk size, etc.)
+│       ├── loader.py       # Load PDFs
+│       ├── chunker.py      # Split text into chunks
+│       ├── embedder.py     # Create embeddings
+│       ├── store.py        # Save/load vectors
+│       ├── retriever.py    # Find relevant chunks
+│       ├── llm.py          # Generate answers
+│       └── pipeline.py     # Glue everything together
+├── tests/                  # Tests live outside the package
+│   └── test_loader.py      # Example test file
+├── pyproject.toml          # Project metadata and dependencies
+├── uv.lock                 # Locked dependency versions (created by uv)
+└── README.md

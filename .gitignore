@@ -1,0 +1,55 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Vector Databases (ChromaDB)
+data/chroma/
+data/chroma_test/
+
+# Uploaded / local documents
+data/pdfs/
+data/uploads/
+*.pdf
+!tests/fixtures/*.pdf
+
+# Streamlit
+.streamlit/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs / temp
+*.log
+tmp/
+temp/
+.cache/
+
+# Model / embedding caches 
+.cache/huggingface/
+sentence-transformers/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Coverage / tooling
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
